@@ -1,0 +1,18 @@
+{
+  "name": "kinelo",
+  "displayName": "KinElo",
+  "version": "1.0.0",
+  "description": "Search films, log what you watch, rank your favourites and get personal recommendations with your KinElo account.",
+  "author": {
+    "name": "KinElo",
+    "email": "info@kinelo.app"
+  },
+  "homepage": "https://www.kinelo.app/mcp",
+  "repository": "https://github.com/noah-akhnai/kinelo-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["kinelo", "movies", "films", "watchlist", "ratings", "recommendations", "mcp"],
+  "category": "integrations",
+  "tags": ["kinelo", "movies", "entertainment", "mcp"],
+  "mcpServers": "./mcp.json"
+}

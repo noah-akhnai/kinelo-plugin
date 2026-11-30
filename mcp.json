@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kinelo": {
+      "type": "http",
+      "url": "https://kinelo-mcp-186369207052.us-central1.run.app/mcp"
+    }
+  }
+}
