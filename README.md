@@ -14,11 +14,12 @@ with Apple or Google (OAuth 2.1 with PKCE). KinElo is free.
 - Show the global Top list, your followers and who you follow, and other members'
   ratings where their privacy settings allow it
 
-Signing in creates a KinElo account if you do not have one. Rankings you record also
-feed KinElo's global board.
+Signing in creates a KinElo account if you do not have one. Rankings you record may
+also feed KinElo's global board.
 
 ## Links
 
 - Setup and tool reference: https://www.kinelo.app/mcp
 - Privacy policy: https://www.kinelo.app/privacy
+- Terms of service: https://kinelo-mcp-186369207052.us-central1.run.app/terms
 - Support: https://www.kinelo.app/support or info@kinelo.app

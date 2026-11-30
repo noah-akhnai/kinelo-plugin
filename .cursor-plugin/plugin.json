@@ -2,6 +2,9 @@
   "name": "kinelo",
   "displayName": "KinElo",
   "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
   "description": "Search films, log what you watch, rank your favourites and get personal recommendations with your KinElo account.",
   "author": {
     "name": "KinElo",
