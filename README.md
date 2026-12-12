@@ -21,5 +21,5 @@ also feed KinElo's global board.
 
 - Setup and tool reference: https://www.kinelo.app/mcp
 - Privacy policy: https://www.kinelo.app/privacy
-- Terms of service: https://kinelo-mcp-186369207052.us-central1.run.app/terms
+- Terms of service: https://mcp.kinelo.app/terms
 - Support: https://www.kinelo.app/support or info@kinelo.app
